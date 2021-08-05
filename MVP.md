@@ -27,6 +27,10 @@ then the mass and energy balance for these nodes is:
 
 # Feature: Life of field
 
+As an operational engineer,  
+in order to understand the state of the system over time,  
+I want to see pressure, temperature and flowrate at each node based upon initial conditions over time, including changing input flowrates.
+
 Given the hynet model  
 and the pressures at the reservoirs are:  
 
