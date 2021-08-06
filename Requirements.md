@@ -4,6 +4,21 @@
 * Gas and liquid both need to be handled but always single phase.  
   * Check the fraction of liquid is exactly 0 or 1. Error otherwise.
 
+## UI
+
+Show whether the fluid is gas or liquid.
+
+Display pressure, temperature and flowrate for the following points of interest:
+
+- Compressor
+- Douglas manifold
+- Hamilton - wellhead
+- Hamilton - reservoir
+- Hamilton North - wellhead
+- Hamilton North - reservoir
+- Lennox - wellhead
+- Lennox - reservoir
+
 ## Input
 
 x is horizontal distance  
