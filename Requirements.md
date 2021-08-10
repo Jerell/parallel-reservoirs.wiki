@@ -1,8 +1,18 @@
-* Pipes are defined with length and elevation.  
-  * There is no requirement to validate that the pipes fit together.
-* Composition is fixed therefore density and viscosity can be calculated from other properties.
-* Gas and liquid both need to be handled but always single phase.  
-  * Check the fraction of liquid is exactly 0 or 1. Error otherwise.
+Pipes are defined with length and elevation. X and Y positions from any input files should be used to determine the lengths of pipe segments. 
+
+## Composition
+
+Composition is fixed. Fluid properties such as density, viscosity and enthalpy should be determined by reading lookup tables.
+
+Lookup tables will provide values for a range of pressures and temperatures.
+
+- [x] The lookup function should identify the closest pressure/temperature points in the table  
+- [x] If a point does not match those on the lookup table, its value should be determined using linear interpolation of the surrounding points
+
+Gas and liquid both need to be handled but always single phase.  
+
+- [x] The phase of the fluid should be evaluated throughout the system
+- [x] If the fluid is ever two-phase, throw an error
 
 ## UI
 
@@ -18,11 +28,6 @@ Display pressure, temperature and flowrate for the following points of interest:
 - Hamilton North - reservoir
 - Lennox - wellhead
 - Lennox - reservoir
-
-## Input
-
-x is horizontal distance  
-y is elevation relative to sea level - use trigonometry to calculate pipeline length
 
 ### Douglas to Lennox
 
