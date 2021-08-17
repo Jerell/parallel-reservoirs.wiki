@@ -29,3 +29,9 @@ If the `pressure` property of the `Fluid` passed to the `Reservoir` matches the 
 If the pressure is too low, the `Splitter` applies a lower flowrate. If it is too high, the `Splitter` applies a higher flowrate. This repeats until the final `Fluid` pressure matches the `Reservoir` pressure or until the method has looped 25 times.
 
 ![Flowchart: Search branch flowrate method logic](https://raw.githubusercontent.com/Jerell/parallel-reservoirs/main/public/images/searchBranchFlowrate.png)
+
+# Inlet
+
+The `Inlet` object defines the properties of a new `Fluid` which is passed on to a `PipeSeg`. It has a method to search for a pressure that results in all downstream nodes reporting that the pressure of the received fluid is correct, which works similarly to the `Splitter.searchBranchFlowRate` method described above.
+
+![Flowchart: Inlet pressure guess logic](https://raw.githubusercontent.com/Jerell/parallel-reservoirs/main/public/images/inlet.png)
